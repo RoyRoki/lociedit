@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+venv/
+.env
+
+# PyInstaller
+build/
+dist/
+*.spec.bak
+
+# CineFlow data (local user files)
+uploads/
+outputs/
+history.json
+*.srt
+
+# macOS
+.DS_Store
+.AppleDouble
+*.app
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# Whisper cache (large model files)
+# ~/.cache/whisper is fine — don't commit models
