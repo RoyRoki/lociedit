@@ -1,8 +1,8 @@
-# 🎬 CineFlow — Local AI Video Editing
+# 🎬 LociEdit — Local AI Video Editing
 
 **Free. Open Source. No Cloud. No Subscription.**
 
-CineFlow is a full end-to-end AI video editing suite that runs entirely on your machine. No data leaves your computer. No accounts. No internet required after setup.
+LociEdit is a full end-to-end AI video editing suite that runs entirely on your machine. No data leaves your computer. No accounts. No internet required after setup.
 
 > Built for creators who want the power of AI editing tools without giving up their privacy or paying monthly fees.
 
@@ -32,10 +32,10 @@ CineFlow is a full end-to-end AI video editing suite that runs entirely on your 
 
 ## 🖥️ Desktop App (macOS)
 
-CineFlow runs as a native macOS desktop application — no browser, no terminal, no cloud.
+LociEdit runs as a native macOS desktop application — no browser, no terminal, no cloud.
 
 ### Download
-→ [Download CineFlow for macOS (Apple Silicon)](https://github.com/RoyRoki/cineflow/releases/latest)
+→ [Download LociEdit for macOS (Apple Silicon)](https://github.com/RoyRoki/lociedit/releases/latest)
 
 ### Requirements
 - macOS 13 Ventura or later
@@ -48,8 +48,8 @@ CineFlow runs as a native macOS desktop application — no browser, no terminal,
 
 ```bash
 # 1. Clone
-git clone https://github.com/RoyRoki/cineflow.git
-cd cineflow
+git clone https://github.com/RoyRoki/lociedit.git
+cd lociedit
 
 # 2. Create virtual environment
 python3 -m venv venv
@@ -75,7 +75,7 @@ python desktop.py
 
 ```bash
 ./build_app.sh
-# Output: dist/CineFlow.app
+# Output: dist/LociEdit.app
 # Drag to /Applications to install
 ```
 
@@ -84,7 +84,7 @@ python desktop.py
 ## 🏗️ Architecture
 
 ```
-cineflow/
+lociedit/
 ├── main.py          # FastAPI backend — transcription, rendering, history API
 ├── desktop.py       # PyWebView launcher — wraps the web UI in a native window
 ├── static/
@@ -123,7 +123,7 @@ We welcome all contributions! See [CONTRIBUTING.md](CONTRIBUTING.md) for guideli
 
 ## 📋 Roadmap
 
-See [GitHub Projects](https://github.com/RoyRoki/cineflow/projects) for the full roadmap.
+See [GitHub Projects](https://github.com/RoyRoki/lociedit/projects) for the full roadmap.
 
 ---
 
@@ -141,5 +141,5 @@ rokiroydev@gmail.com
 ---
 
 <p align="center">
-  <strong>CineFlow — Edit smarter. Stay local. Stay free.</strong>
+  <strong>LociEdit — Edit smarter. Stay local. Stay free.</strong>
 </p>

@@ -2,7 +2,7 @@
 cd "$(dirname "$0")"
 source venv/bin/activate
 echo ""
-echo "  🎬  CineFlow"
+echo "  🎬  LociEdit"
 echo "  ──────────────────────────────"
 echo "  Open: http://localhost:8000"
 echo ""

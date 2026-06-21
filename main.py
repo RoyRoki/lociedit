@@ -1,5 +1,5 @@
 """
-CineFlow — AI subtitle generator with trending social-media templates.
+LociEdit — AI subtitle generator with trending social-media templates.
 """
 import json
 import os
@@ -16,11 +16,11 @@ from fastapi import FastAPI, UploadFile, File, Form, HTTPException
 from fastapi.responses import FileResponse, JSONResponse
 from fastapi.staticfiles import StaticFiles
 
-app = FastAPI(title="CineFlow")
+app = FastAPI(title="LociEdit")
 
-# When running as a .app bundle, desktop.py sets CINEFLOW_DATA to a
+# When running as a .app bundle, desktop.py sets LOCIEDIT_DATA to a
 # user-writable directory; otherwise use the project folder.
-_bundle = Path(os.environ.get("CINEFLOW_DATA", Path(__file__).parent))
+_bundle = Path(os.environ.get("LOCIEDIT_DATA", Path(__file__).parent))
 BASE         = Path(__file__).parent   # code / assets live here
 UPLOAD_DIR   = _bundle / "uploads"
 OUTPUT_DIR   = _bundle / "outputs"

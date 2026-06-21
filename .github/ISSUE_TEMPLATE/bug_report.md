@@ -1,6 +1,6 @@
 ---
 name: Bug report
-about: Report a bug in CineFlow
+about: Report a bug in LociEdit
 title: '[BUG] '
 labels: bug
 assignees: ''

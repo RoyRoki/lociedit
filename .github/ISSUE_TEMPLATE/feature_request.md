@@ -1,6 +1,6 @@
 ---
 name: Feature request
-about: Suggest a new feature for CineFlow
+about: Suggest a new feature for LociEdit
 title: '[FEATURE] '
 labels: enhancement
 assignees: ''
@@ -8,7 +8,7 @@ assignees: ''
 
 ## Feature Description
 
-A clear and concise description of the feature you'd like to see in CineFlow.
+A clear and concise description of the feature you'd like to see in LociEdit.
 
 ## Use Case
 

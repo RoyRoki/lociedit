@@ -1,11 +1,11 @@
 #!/bin/bash
-# ── Build CineFlow.app ────────────────────────────────────────────────────────
+# ── Build LociEdit.app ────────────────────────────────────────────────────────
 set -e
 DIR="$(cd "$(dirname "$0")" && pwd)"
 cd "$DIR"
 
 echo ""
-echo "  🎬  Building CineFlow.app"
+echo "  🎬  Building LociEdit.app"
 echo "  ──────────────────────────────────────────"
 
 source venv/bin/activate
@@ -14,11 +14,11 @@ source venv/bin/activate
 pip install -q platformdirs
 
 echo "  Running PyInstaller..."
-pyinstaller CineFlow.spec --noconfirm --clean
+pyinstaller LociEdit.spec --noconfirm --clean
 
 echo ""
 echo "  ✅  Done!"
-echo "  App → dist/CineFlow.app"
+echo "  App → dist/LociEdit.app"
 echo ""
-echo "  To install: drag 'dist/CineFlow.app' to your Applications folder."
+echo "  To install: drag 'dist/LociEdit.app' to your Applications folder."
 echo ""

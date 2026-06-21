@@ -1,5 +1,5 @@
 """
-CineFlow — Desktop launcher
+LociEdit — Desktop launcher
 Starts the FastAPI server on a free port, then opens a native macOS window.
 """
 import os
@@ -16,7 +16,7 @@ if getattr(sys, "frozen", False):
     BUNDLE = Path(sys._MEIPASS)  # type: ignore[attr-defined]
     # User data lives in ~/Library/Application Support so it survives app updates
     import platformdirs  # type: ignore
-    DATA = Path(platformdirs.user_data_dir("CineFlow", "CineFlow"))
+    DATA = Path(platformdirs.user_data_dir("LociEdit", "LociEdit"))
 else:
     BUNDLE = Path(__file__).resolve().parent
     DATA   = BUNDLE
@@ -26,7 +26,7 @@ os.chdir(BUNDLE)
 sys.path.insert(0, str(BUNDLE))
 
 # Override the paths main.py uses BEFORE importing it
-os.environ["CINEFLOW_DATA"] = str(DATA)
+os.environ["LOCIEDIT_DATA"] = str(DATA)
 DATA.mkdir(parents=True, exist_ok=True)
 (DATA / "uploads").mkdir(exist_ok=True)
 (DATA / "outputs").mkdir(exist_ok=True)
@@ -69,7 +69,7 @@ def main():
     # Block until server responds (shows a native loading state)
     if not wait_for_server(url):
         import webview  # noqa: F401
-        webview.create_window("CineFlow — Error",
+        webview.create_window("LociEdit — Error",
                               html="<h2 style='font-family:sans-serif;color:red;"
                                    "padding:40px'>Server failed to start.</h2>",
                               width=480, height=200)
@@ -80,7 +80,7 @@ def main():
 
     # macOS: disable the default pywebview HTTP server (we have our own)
     window = webview.create_window(
-        title   = "🎬 CineFlow — Local AI Editor",
+        title   = "🎬 LociEdit — Local AI Editor",
         url     = url,
         width   = 1280,
         height  = 840,

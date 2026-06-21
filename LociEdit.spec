@@ -1,7 +1,7 @@
 # -*- mode: python ; coding: utf-8 -*-
 """
-PyInstaller spec for CineFlow macOS .app
-Build with:  pyinstaller CineFlow.spec
+PyInstaller spec for LociEdit macOS .app
+Build with:  pyinstaller LociEdit.spec
 """
 import sys
 from pathlib import Path
@@ -49,7 +49,7 @@ exe = EXE(
     a.scripts,
     [],
     exclude_binaries=True,
-    name="CineFlow",
+    name="LociEdit",
     debug=False,
     bootloader_ignore_signals=False,
     strip=False,
@@ -64,22 +64,22 @@ coll = COLLECT(
     a.datas,
     strip=False,
     upx=False,
-    name="CineFlow",
+    name="LociEdit",
 )
 
 app = BUNDLE(
     coll,
-    name="CineFlow.app",
+    name="LociEdit.app",
     # Drop a 1024×1024 icon.icns in the project folder to use it
     icon=str(ROOT / "icon.icns") if (ROOT / "icon.icns").exists() else None,
-    bundle_identifier="com.cineflow.app",
+    bundle_identifier="com.lociedit.app",
     info_plist={
-        "CFBundleName": "CineFlow",
-        "CFBundleDisplayName": "CineFlow",
+        "CFBundleName": "LociEdit",
+        "CFBundleDisplayName": "LociEdit",
         "CFBundleShortVersionString": "1.0.0",
         "NSHighResolutionCapable": True,
-        "NSMicrophoneUsageDescription": "CineFlow does not use the microphone.",
-        "NSCameraUsageDescription": "CineFlow does not use the camera.",
+        "NSMicrophoneUsageDescription": "LociEdit does not use the microphone.",
+        "NSCameraUsageDescription": "LociEdit does not use the camera.",
         "LSUIElement": False,
     },
 )

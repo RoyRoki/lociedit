@@ -1,6 +1,6 @@
-# Contributing to CineFlow
+# Contributing to LociEdit
 
-Thank you for your interest in contributing to CineFlow! This document explains how to get involved.
+Thank you for your interest in contributing to LociEdit! This document explains how to get involved.
 
 ---
 
@@ -9,8 +9,8 @@ Thank you for your interest in contributing to CineFlow! This document explains 
 ### 1. Fork & Clone
 ```bash
 # Fork via GitHub UI, then:
-git clone https://github.com/YOUR_USERNAME/cineflow.git
-cd cineflow
+git clone https://github.com/YOUR_USERNAME/lociedit.git
+cd lociedit
 ```
 
 ### 2. Set Up Dev Environment
@@ -36,7 +36,7 @@ python desktop.py
 ## 📁 Project Structure
 
 ```
-cineflow/
+lociedit/
 ├── main.py          # Backend: FastAPI routes, Whisper transcription, Pillow rendering
 │   ├── /api/transcribe    # POST — upload video → get SRT + word timestamps
 │   ├── /api/render        # POST — SRT + style params → rendered video
@@ -47,7 +47,7 @@ cineflow/
 ├── static/
 │   └── index.html   # Full frontend: 4-step wizard, all UI controls
 ├── fonts/           # Bundled font files (.ttf)
-├── CineFlow.spec    # PyInstaller build config
+├── LociEdit.spec    # PyInstaller build config
 └── build_app.sh     # One-command .app builder
 ```
 
@@ -72,7 +72,7 @@ cineflow/
 
 ## 🧩 How to Add a New AI Feature
 
-CineFlow is designed to be modular. Each AI feature follows this pattern:
+LociEdit is designed to be modular. Each AI feature follows this pattern:
 
 1. Add a new FastAPI route in `main.py` (or a new file for larger features)
 2. The route processes the video/audio locally (no network calls)
@@ -109,8 +109,8 @@ Use the GitHub Issues template. Include:
 
 ## 💬 Community
 
-- GitHub Discussions: [Ask questions, share ideas](https://github.com/RoyRoki/cineflow/discussions)
-- Issues: [Bug reports & feature requests](https://github.com/RoyRoki/cineflow/issues)
+- GitHub Discussions: [Ask questions, share ideas](https://github.com/RoyRoki/lociedit/discussions)
+- Issues: [Bug reports & feature requests](https://github.com/RoyRoki/lociedit/issues)
 
 ---
 
